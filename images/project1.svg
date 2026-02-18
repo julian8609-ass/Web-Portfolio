@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0ea5a4"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#071023"/>
+  <rect x="60" y="60" width="1080" height="680" rx="14" fill="url(#g)" opacity="0.12"/>
+  <g fill="#e6eef6" font-family="sans-serif">
+    <text x="90" y="160" font-size="44" font-weight="700">Portfolio Site</text>
+    <text x="90" y="220" font-size="20" fill="#9aa6b2">Responsive layout • HTML • CSS Grid</text>
+  </g>
+  <g transform="translate(90,260)" fill="#0b1220">
+    <rect width="1000" height="360" rx="8" fill="#071827" opacity="0.6"/>
+  </g>
+</svg>
